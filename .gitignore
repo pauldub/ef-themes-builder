@@ -1,0 +1,41 @@
+# Binaries and build artifacts
+/ef-themes-builder
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Generated themes (these are build artifacts)
+/themes/
+
+# Downloaded test data (can be regenerated)
+/testdata/ef-themes/
+
+# Zed extension build artifacts
+*.tar.gz
+/zed-extension/themes/
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
+# Claude conversation files
+.claude/
